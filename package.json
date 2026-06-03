@@ -1,0 +1,28 @@
+{
+  "name": "chinesonline-admin",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "typecheck": "nuxi typecheck"
+  },
+  "devDependencies": {
+    "@nuxt/ui": "^2.16.0",
+    "nuxt": "^3.11.0",
+    "sass": "^1.77.0",
+    "typescript": "^5.4.0",
+    "vue": "^3.4.0",
+    "vue-router": "^4.3.0",
+    "vue-tsc": "^3.3.3"
+  },
+  "dependencies": {
+    "@vee-validate/zod": "^4.12.6",
+    "firebase": "^10.12.0",
+    "vee-validate": "^4.12.6",
+    "zod": "^3.23.8"
+  }
+}
